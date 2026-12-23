@@ -7,6 +7,8 @@ description: Watch a KOL or a brand for reputation risk with SocialOne Crisis Al
 
 A crisis monitor scans chosen platforms for a creator or brand every day, labels each new post (sentiment, risk category, severity) and raises incidents. Brand monitors also pull online news. Platforms: Facebook, TikTok, Threads, Instagram.
 
+The crisis tools are listed only for accounts that have Crisis Alert switched on. If they are missing, say that Crisis Alert is not enabled for this account and point to socialone@conversion.vn; if it was switched on recently, the user needs to reconnect SocialOne. Do not imitate a crisis report with other tools without saying so.
+
 ## Read first (free)
 - `list_crisis_monitors`, then `get_crisis_monitor` for one monitor.
 - `get_crisis_report` (`monitor_id`, `days`): status, mentions per day by sentiment, risk categories, top risky mentions, incidents, last scan. Start every answer from this.

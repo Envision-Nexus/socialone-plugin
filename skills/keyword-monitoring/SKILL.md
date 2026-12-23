@@ -8,7 +8,7 @@ description: Set up and read SocialOne keyword trackers across Facebook, TikTok,
 ## One tracker, five sources
 A keyword tracker watches Facebook (posts and comments), TikTok, YouTube, Instagram and Threads. Each tracker has `sources` (which platforms it runs on) and is read one source at a time.
 
-**Video trackers are deprecated.** `list_video_trackers`, `get_video_tracker_summary`, `list_video_tracker_videos`, `create_video_tracker`, `update_video_tracker`, `delete_video_tracker` and `scan_video_trackers` are being removed. Use the keyword tracker tools below instead, even if the user says "video tracker".
+Video trackers no longer exist as separate tools. If the user says "video tracker", use the keyword tracker tools below.
 
 ## Try before saving
 `search_videos` finds videos by keyword without saving anything and costs nothing. Use it first to tune the keywords. Its `keywords` take one entry per line with `|` between alternatives: `["sale|discount", "shoes"]` means (sale OR discount) AND shoes.
